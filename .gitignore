@@ -1,0 +1,16 @@
+# Credentials
+.env
+
+# Data files (contains real email lists, must not be committed)
+contacts.csv
+data.csv
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
